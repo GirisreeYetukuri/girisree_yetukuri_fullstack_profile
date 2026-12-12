@@ -6,27 +6,32 @@ const Skills = () => {
   const skillCategories = [
     {
       title: 'Core Frontend',
-      skills: ['React', 'JavaScript', 'TypeScript', 'HTML5', 'CSS3'],
+      skills: ['React', 'React Native', 'JavaScript', 'TypeScript', 'HTML5', 'CSS3'],
       accent: 'mint',
     },
     {
+      title: 'Backend & APIs',
+      skills: ['Node.js', 'Express.js', 'Python', 'REST APIs', 'API Contracts', 'SQL'],
+      accent: 'coral',
+    },
+    {
       title: 'Architecture',
-      skills: ['Microfrontends', 'Module Federation', 'Nx Monorepo', 'Component Libraries', 'Webpack', 'Vite'],
+      skills: ['Microfrontends', 'Module Federation', 'Nx', 'Webpack', 'Vite'],
       accent: 'indigo',
     },
     {
       title: 'State & Data',
-      skills: ['Redux', 'Redux Toolkit', 'React Query', 'Context API', 'GraphQL', 'REST', 'WebSockets'],
+      skills: ['Redux', 'Redux Toolkit', 'React Query', 'Context API', 'GraphQL'],
       accent: 'coral',
     },
     {
       title: 'UI, UX & Accessibility',
-      skills: ['Figma', 'Material UI', 'Tailwind CSS', 'Storybook', 'AG Grid', 'React Big Calendar', 'WCAG 2.1'],
+      skills: ['Figma', 'Material UI', 'Tailwind CSS', 'Storybook', 'AG Grid', 'WCAG 2.1'],
       accent: 'mint',
     },
     {
       title: 'Testing & Quality',
-      skills: ['Jest', 'React Testing Library', 'Cypress', 'FitNesse', 'TDD', 'Code Reviews'],
+      skills: ['Jest', 'React Testing Library', 'Cypress', 'TDD', 'FitNesse'],
       accent: 'indigo',
     },
     {

@@ -37,18 +37,18 @@ const Hero = () => {
         </motion.h1>
 
         <motion.p className="hero-title" variants={reveal} transition={{ duration: 0.55 }}>
-          UI/UX React Developer <span>•</span> Frontend Architect
+          Full-Stack Developer <span>•</span> React & TypeScript <span>•</span> Node.js
         </motion.p>
 
         <motion.p className="hero-description" variants={reveal} transition={{ duration: 0.55 }}>
-          I design and build scalable React experiences—from scenario-driven financial workflows and dense data grids
-          to accessible healthcare platforms—with 6 years of experience across React, TypeScript, Figma, and microfrontends.
+          I build accessible, high-performance enterprise applications across React, TypeScript, Node.js/Express,
+          REST APIs, SQL databases, Python, and Azure—with 5+ years of full-stack experience.
         </motion.p>
 
         <motion.div className="hero-proof" variants={reveal} transition={{ duration: 0.55 }}>
           <div>
-            <strong>6+</strong>
-            <span>Years of frontend experience</span>
+            <strong>5+</strong>
+            <span>Years of full-stack experience</span>
           </div>
           <div>
             <strong>85%</strong>
