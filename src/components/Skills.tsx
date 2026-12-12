@@ -6,8 +6,13 @@ const Skills = () => {
   const skillCategories = [
     {
       title: 'Core Frontend',
-      skills: ['React', 'JavaScript', 'TypeScript', 'HTML5', 'CSS3'],
+      skills: ['React', 'React Native', 'JavaScript (ES6+)', 'TypeScript', 'HTML5', 'CSS3', 'Responsive Design'],
       accent: 'mint',
+    },
+    {
+      title: 'Backend & APIs',
+      skills: ['Node.js', 'Express.js', 'Python', 'REST', 'API Contracts', 'GraphQL', 'WebSockets', 'Axios'],
+      accent: 'coral',
     },
     {
       title: 'Architecture',
@@ -16,12 +21,12 @@ const Skills = () => {
     },
     {
       title: 'State & Data',
-      skills: ['Redux', 'Redux Toolkit', 'React Query', 'Context API', 'GraphQL', 'REST', 'WebSockets'],
+      skills: ['Redux', 'Redux Toolkit', 'Redux Thunk', 'React Query', 'Context API', 'MySQL', 'PostgreSQL'],
       accent: 'coral',
     },
     {
       title: 'UI, UX & Accessibility',
-      skills: ['Figma', 'Material UI', 'Tailwind CSS', 'Storybook', 'AG Grid', 'React Big Calendar', 'WCAG 2.1'],
+      skills: ['Figma', 'Material UI', 'Tailwind CSS', 'Storybook', 'AG Grid', 'React Big Calendar', 'Recharts', 'React Table', 'WCAG 2.1'],
       accent: 'mint',
     },
     {
