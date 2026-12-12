@@ -11,13 +11,10 @@ const Experience = () => {
       period: 'July 2026 — Present',
       summary: 'Enterprise workflow platform for financial forecasting and modeling, covering scenario setup, scheduling, execution tracking, and reporting.',
       achievements: [
-        'Built contract-first REST APIs with backend developers, defining endpoints, schemas, status codes, and errors for parallel mock-server validation.',
-        'Integrated Axios interceptors with authentication headers and consistent loading and error handling for scenario and execution workflows.',
-        'Managed Redux actions, reducers, selectors, and async states while keeping scenarios, executions, calendars, and filters consistent.',
-        'Built conditional multi-step Material UI forms and AG Grid/calendar views with memoization and lazy loading for responsive data-heavy screens.',
-        'Implemented state-driven execution progress bars and React Big Calendar drag-and-drop scheduling with legends, filtering, and date navigation.',
-        'Designed responsive Figma prototypes and reusable components, and achieved 85% Jest/RTL coverage through test-driven development.',
-        'Ran integration tests with FitNesse and automated Jenkins builds, Docker packaging, environment-based configuration, and AI-assisted changes validated before merge.',
+        'Built contract-first REST APIs and integrated them with Redux and Axios across scenario setup, scheduling, and execution tracking.',
+        'Created responsive Material UI forms, AG Grid views, and drag-and-drop calendar workflows for complex enterprise planning.',
+        'Optimized data-heavy screens with lazy loading and memoization, and delivered accessible Figma-based components.',
+        'Achieved 85% Jest/RTL coverage and automated Jenkins, Docker, and FitNesse validation across environments.',
       ],
     },
     {
@@ -27,10 +24,9 @@ const Experience = () => {
       period: 'November 2023 — June 2026',
       summary: 'Cross-platform remote patient monitoring for medical device logistics across healthcare facilities.',
       achievements: [
-        'Built React and React Native workflows with shared Redux Toolkit state and TypeScript interfaces, slices, thunks, and reusable components.',
-        'Created accessible MUI, Tailwind CSS, and React Native Paper components to WCAG 2.1 with ARIA, keyboard navigation, and screen reader testing.',
-        'Published shared npm UI components and custom hooks, and improved responsiveness 40% with Recharts, React Table, memo, lazy loading, and React Query.',
-        'Led Webpack Module Federation and Nx architecture, cutting build times 60%, and deployed Azure solutions with OAuth, GitHub Actions, and Azure DevOps.',
+        'Built React and React Native workflows with shared Redux Toolkit and TypeScript for web and field operations.',
+        'Delivered accessible MUI, Tailwind CSS, and React Native Paper components that meet WCAG 2.1 standards.',
+        'Improved responsiveness 40% and reduced build times 60% through shared npm components, React optimization, and microfrontends.',
       ],
     },
     {
@@ -40,9 +36,9 @@ const Experience = () => {
       period: 'August 2022 — August 2023',
       summary: 'Enterprise talent allocation platform for consultant assignments, availability, and resource utilization.',
       achievements: [
-        'Built a modular React and TypeScript SPA with JWT authentication for profiles, assignments, availability, and analytics.',
-        'Published a reusable Storybook component library and implemented drag-and-drop conflict detection for talent allocation.',
-        'Maintained GraphQL search queries and reduced initial load time 30% through memoization, lazy loading, and code splitting.',
+        'Built a modular React and TypeScript SPA with JWT authentication for profiles, assignments, and availability.',
+        'Published a reusable Storybook component library and drag-and-drop tools with real-time conflict detection.',
+        'Reduced initial load time 30% with memoization and code splitting while maintaining GraphQL search capabilities.',
       ],
     },
     {
@@ -52,9 +48,8 @@ const Experience = () => {
       period: 'August 2021 — June 2022',
       summary: 'Internal request management SPA for workflow tracking, role-based operations, and real-time status updates.',
       achievements: [
-        'Built responsive React interfaces with Hooks, Context API, and React Router.',
-        'Integrated REST APIs and implemented validated role-based workflows.',
-        'Contributed feature branch work across sprint planning and QA coordination in an Agile team.',
+        'Built responsive role-based React interfaces with Hooks, Context API, React Router, and validated workflows.',
+        'Integrated REST APIs for file uploads and multi-stage request tracking in a modular single-page application.',
       ],
     },
     {
@@ -64,9 +59,8 @@ const Experience = () => {
       period: 'January 2021 — July 2021',
       summary: 'Learning management platform for courses, quizzes, assessments, and progress tracking.',
       achievements: [
-        'Built course, quiz, and assignment experiences with React and Axios.',
-        'Implemented dynamic course progress and form validation.',
-        'Applied lazy loading and code splitting to improve page load times.',
+        'Built course, quiz, and progress experiences with React and REST API integration.',
+        'Applied lazy loading and code splitting to improve page load performance.',
       ],
     },
   ];

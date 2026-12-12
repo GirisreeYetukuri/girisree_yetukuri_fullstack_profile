@@ -5,7 +5,6 @@ import './About.css';
 const About = () => {
   const highlights = [
     { number: '5+', label: 'Years building full-stack applications' },
-    { number: '5', label: 'Companies across finance, healthcare & enterprise' },
   ];
 
   return (
