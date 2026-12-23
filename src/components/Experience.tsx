@@ -8,7 +8,6 @@ const Experience = () => {
       title: 'Full-Stack React Developer',
       company: 'Freddie Mac',
       location: 'Virginia / Enterprise environment',
-      period: 'July 2026 — Present',
       summary: 'Enterprise workflow platform for financial forecasting and modeling, covering scenario setup, scheduling, execution tracking, and reporting.',
       achievements: [
         'Built contract-first REST APIs and integrated them with Redux and Axios across scenario setup, scheduling, and execution tracking.',
@@ -21,7 +20,6 @@ const Experience = () => {
       title: 'Frontend Developer',
       company: 'Health Recovery Solutions',
       location: 'Hoboken, New Jersey · Remote',
-      period: 'November 2023 — June 2026',
       summary: 'Cross-platform remote patient monitoring for medical device logistics across healthcare facilities.',
       achievements: [
         'Built React and React Native workflows with shared Redux Toolkit and TypeScript for web and field operations.',
@@ -33,7 +31,6 @@ const Experience = () => {
       title: 'Associate Software Engineer',
       company: 'Accenture',
       location: 'Bengaluru, India',
-      period: 'August 2022 — August 2023',
       summary: 'Enterprise talent allocation platform for consultant assignments, availability, and resource utilization.',
       achievements: [
         'Built a modular React and TypeScript SPA with JWT authentication for profiles, assignments, and availability.',
@@ -45,7 +42,6 @@ const Experience = () => {
       title: 'Junior React Developer',
       company: 'Nextbrain',
       location: 'Bengaluru, India',
-      period: 'August 2021 — June 2022',
       summary: 'Internal request management SPA for workflow tracking, role-based operations, and real-time status updates.',
       achievements: [
         'Built responsive role-based React interfaces with Hooks, Context API, React Router, and validated workflows.',
@@ -56,7 +52,6 @@ const Experience = () => {
       title: 'Frontend Intern',
       company: 'Terex Soft',
       location: 'Bengaluru, India',
-      period: 'January 2021 — July 2021',
       summary: 'Learning management platform for courses, quizzes, assessments, and progress tracking.',
       achievements: [
         'Built course, quiz, and progress experiences with React and REST API integration.',
@@ -76,7 +71,7 @@ const Experience = () => {
           transition={{ duration: 0.5 }}
         >
           <p className="section-subtitle">03 / Experience</p>
-          <h2 className="section-title">From interfaces to systems.</h2>
+          <h2 className="section-title">From interfaces to systems</h2>
         </motion.div>
 
         <div className="experience-timeline">
@@ -100,7 +95,6 @@ const Experience = () => {
                     <h3 className="experience-title">{exp.title}</h3>
                     <p className="experience-location">{exp.location}</p>
                   </div>
-                  <p className="experience-period">{exp.period}</p>
                 </header>
 
                 <p className="experience-description">{exp.summary}</p>
